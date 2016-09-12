@@ -3,10 +3,10 @@
 討論會時間地點：每週二早上10點於914
 
 以下是我們的：
+* [Facebook社團](https://www.facebook.com/groups/1022708484514663)
+
 * [Hackfoldr](http://hackfoldr.org/iancupythonmeetup)
 
 * [Hackpad](https://iancupythonmeetup.hackpad.com)
 
 * [GitHub專案 (討論會筆記)](https://github.com/YihaoSu/IANCUPythonMeetup)
-
-* [Facebook社團](https://www.facebook.com/groups/1022708484514663)
