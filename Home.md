@@ -1,6 +1,6 @@
 # 中央大學天文所Python使用者討論會
 
-討論會時間地點：每週五早上10點於914
+討論會時間地點：每週二早上10點於914
 
 以下是我們的：
 * [Hackfoldr](http://hackfoldr.org/iancupythonmeetup)
