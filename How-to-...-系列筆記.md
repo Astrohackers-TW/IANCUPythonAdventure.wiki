@@ -6,3 +6,4 @@
 * [如何使用Python畫圖？](https://github.com/YihaoSu/IANCUPythonMeetup/blob/master/notebooks/notebooks4HowtoSeries/how_to_plot_data.ipynb)
 * [如何自訂函式、模組及類別?](https://github.com/YihaoSu/IANCUPythonMeetup/blob/master/notebooks/notebooks4HowtoSeries/how_to_define_function_module_class.ipynb)
 * [如何使用Python擬合資料?](https://github.com/YihaoSu/IANCUPythonMeetup/blob/master/notebooks/notebooks4HowtoSeries/how_to_fit_data.ipynb)
+* [IDL函式與Python的對照表](https://github.com/Astrohackers-TW/IANCUPythonAdventure/blob/master/notebooks/notebooks4HowtoSeries/how_to_IDL2Python.ipynb)
