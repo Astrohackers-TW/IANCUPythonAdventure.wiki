@@ -5,7 +5,7 @@
 以下是我們的：
 * [Facebook社團](https://www.facebook.com/groups/1022708484514663)
 
-* IANCU Python Adventure 遊戲 (https://astrohackers-tw.github.io/IANCUPythonAdventure/)
+* [IANCU Python Adventure 遊戲] (https://astrohackers-tw.github.io/IANCUPythonAdventure/)
 
 * [Hackfoldr](http://hackfoldr.org/iancupythonmeetup)
 
