@@ -1,0 +1,1 @@
+* [Python 基礎(一)](https://github.com/Astrohackers-TW/IANCUPythonAdventure/blob/master/notebooks/notebooks4beginners/01_python_tutorial_basics1.ipynb)
