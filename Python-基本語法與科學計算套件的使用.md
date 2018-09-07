@@ -1,5 +1,5 @@
 ## 說明
-給天文所Python初心者自學或讓各研究室學長姊教學用的Python基礎教材
+給天文所Python初心者自學或讓各研究室學長姊教學用的Python基礎教材。此教材源自[Python在天文研究上的應用之系列文章](https://github.com/YihaoSu/astropython-notes)專案。
 
 ## 教材列表
 * [建立用於科學計算的Python開發環境](https://github.com/Astrohackers-TW/IANCUPythonAdventure/blob/master/notebooks/notebooks4beginners/00_getting_started.ipynb)
