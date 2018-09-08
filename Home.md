@@ -7,12 +7,14 @@
 以下是我們的：
 * [Facebook社團](https://www.facebook.com/groups/1022708484514663)
 
+* [IANCU Python討論會 2017年2~8月內容 (HackMD文件)](https://hackmd.io/s/Sy6dFmVDg)
+
+* [GitHub專案 (討論會筆記)](https://github.com/YihaoSu/IANCUPythonMeetup)
+
 * [IANCU Python Adventure 2.0](https://hackmd.io/c/Syt-yXLJZ)
 
 * [IANCU Python Adventure 1.0](https://astrohackers-tw.github.io/IANCUPythonAdventure/)
 
-* [Hackfoldr](http://hackfoldr.org/iancupythonmeetup)
+* [Hackfoldr (舊資訊)](http://hackfoldr.org/iancupythonmeetup)
 
-* [Hackpad](https://iancupythonmeetup.hackpad.com)
-
-* [GitHub專案 (討論會筆記)](https://github.com/YihaoSu/IANCUPythonMeetup)
+* [Hackpad (舊資訊)](https://iancupythonmeetup.hackpad.com)
