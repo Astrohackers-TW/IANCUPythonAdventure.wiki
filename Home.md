@@ -9,7 +9,7 @@
 
 * [IANCU Python討論會 2017年2~8月內容 (HackMD文件)](https://hackmd.io/s/Sy6dFmVDg)
 
-* [GitHub專案 (討論會筆記)](https://github.com/YihaoSu/IANCUPythonMeetup)
+* [GitHub專案 (討論會筆記)](https://github.com/Astrohackers-TW/IANCUPythonAdventure)
 
 * [IANCU Python Adventure 2.0](https://hackmd.io/c/Syt-yXLJZ)
 
